@@ -10,6 +10,7 @@ import time
 
 # Bot Configuration
 BOT_TOKEN = "8404651703:AAGwEo70d9A-ZEcpstn3vPVAJGSQQSN9hHw"
+BOT_USERNAME = "@LMKC_Youth_Prayer_bot"
 BASE_URL = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
 # Encouraging Bible Verses
@@ -385,6 +386,14 @@ with st.sidebar:
 /stats - View statistics
     """)
     
+    st.markdown("---")
+    st.markdown(f"""
+    **🔗 Bot Link:**  
+    `https://t.me/LMKC_Youth_Prayer_bot`
+    
+    Share this with your community! 💝
+    """)
+    
     # Auto-refresh toggle
     st.markdown("---")
     auto_refresh = st.checkbox("🔄 Auto-refresh (every 5s)", value=True)
@@ -523,22 +532,27 @@ with tab3:
     
     st.markdown("---")
     
-    st.markdown("""
+    st.markdown(f"""
     ### 🌟 Important Setup Instructions
     
-    **To get your bot username:**
-    1. Open Telegram and search for `@BotFather`
-    2. Send `/mybots`
-    3. Select your bot
-    4. Click on your bot's username
-    5. Share this link with your community: `t.me/YOUR_BOT_USERNAME`
+    **Your Bot Information:**
+    - 🤖 Bot Username: `{BOT_USERNAME}`
+    - 🔗 Direct Link: `https://t.me/LMKC_Youth_Prayer_bot`
+    
+    **Share this link with your community:**
+    ```
+    https://t.me/LMKC_Youth_Prayer_bot
+    ```
     
     **Tips for Best Performance:**
     - Keep this dashboard open in a browser tab
     - Enable auto-refresh in the sidebar
     - The bot responds automatically to all messages
     - Check the Live Activity tab to see real-time interactions
+    
+    **Bot is ready to receive prayers! 🙏**
     """)
+
 
 # Footer
 st.markdown("---")
