@@ -125,7 +125,7 @@ if 'prayers_list' not in st.session_state:
 
 # Sidebar
 with st.sidebar:
-    st.image("https://via.placeholder.com/300x200/667eea/ffffff?text=LMKC+Prayer+Bot", use_container_width=True)
+    st.image("https://via.placeholder.com/300x200/667eea/ffffff?text=LMKC+Prayer+Bot", use_column_width=True)
     st.markdown("### 📖 About")
     st.info("""
     This bot helps our community:
